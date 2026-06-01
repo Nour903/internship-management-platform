@@ -1,8 +1,35 @@
-# React + Vite
+# OptiStage – Internship Management Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
 
-Currently, two official plugins are available:
+**OptiStage** is a web application developed as a Final Year Project (PFE) at Sotetel.  
+It aims to simplify internship management by providing a centralized platform for users.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The system includes:
+- User management
+- Document handling
+- Task tracking
+- Statistics and analytics
+- Communication system
+- AI-based assistance component
+
+---
+
+## Tech Stack
+
+- React  
+- Node.js  
+- Express  
+- MongoDB  
+
+---
+
+## Project Context
+
+This project was developed as part of a **Bachelor’s degree in Information and Communication Technology**.
+
+---
+
+## Keywords
+
+Internship Management • Web Application • Data Digitalisation • Artificial Intelligence
